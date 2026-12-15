@@ -9,7 +9,9 @@ public class VenuesController : ControllerBase
     private static readonly List<Venue> Venues = new List<Venue>
     {
         new Venue { ID = 1, Name = "Mansehra View Point", Lat = 34.3300, Lng = 73.1968, Type = "Tourist" },
-        new Venue { ID = 2, Name = "Balakot River View Point", Lat = 34.5300, Lng = 73.3568, Type = "Restaurant" }
+        new Venue { ID = 2, Name = "Balakot River View Point", Lat = 34.5300, Lng = 73.3568, Type = "Restaurant" },
+        new Venue { ID = 3, Name = "Abbottabad View Point", Lat = 34.4800, Lng = 73.4968, Type = "Tourist" },
+        new Venue { ID = 4, Name = "Muzzaffarabad River View Point", Lat = 34.6300, Lng = 73.568, Type = "Restaurant" }
     };
 
     [HttpGet]
